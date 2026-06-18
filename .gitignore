@@ -1,0 +1,4 @@
+demo_data/
+crash_test/
+__pycache__/
+*.pyc
